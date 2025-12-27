@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обо мне - Студент ОмГТУ</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Дополнительные стили из предыдущих сообщений */
+    </style>
+</head>
+<body>
+    <!-- Шапка с навигацией -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="avatar-container">
+                    <img src="https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6737690c54ab8259b4dd60ba_6737691454ab8259b4dd6605/scale_1200" 
+                         alt="Аватар Кирилла" class="main-avatar">
+                </div>
+                <div class="title-container">
+                    <h1>Сайт студента ОмГТУ</h1>
+                    <p class="subtitle">Кирилл, 18 лет, 1 курс</p>
+                </div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#about">Обо мне</a></li>
+                    <li><a href="#education">Образование</a></li>
+                    <li><a href="#hobbies">Хобби</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                    <li><a href="#table-manager">Управление таблицей</a></li>
+                    <li><a href="#slider">Слайдер</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Секция 1: Обо мне -->
+        <section id="about">
+            <h2>Обо мне</h2>
+            <div class="content-wrapper">
+                <div class="text-content">
+                    <p>Привет! Меня зовут Кирилл, мне 18 лет. Я студент первого курса Омского государственного технического университета (ОмГТУ). Учусь на факультете информационных технологий.</p>
+                    <p>В свободное время люблю заниматься спортом и компьютерными играми.</p>
+                </div>
+                <div class="image-content">
+                    <img src="https://avatars.mds.yandex.net/i?id=11cacda6a64cecbc9d4d305ed463788b_l-10105039-images-thumbs&n=13" alt="Фото здания ОмГТУ">
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция 2: Образование -->
+        <section id="education">
+            <h2>Мое образование</h2>
+            <p>В настоящее время я учусь на первом курсе ОмГТУ по специальности "Прикладная информатика".</p>
+            <p>До поступления в университет я закончил школу с углубленным изучением математики, информатики и обществознания</p>
+        </section>
+
+        <!-- Секция 3: Хобби -->
+        <section id="hobbies">
+            <h2>Мои хобби</h2>
+            <p>У меня есть несколько увлечений, которыми я занимаюсь уже много лет:</p>
+            
+            <!-- Таблица хобби -->
+            <table id="hobbies-table">
+                <thead>
+                    <tr>
+                        <th>Хобби</th>
+                        <th>Сколько лет занимаюсь</th>
+                        <th>Уровень</th>
+                        <th>Достижения</th>
+                        <th>Действия</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Тхэквондо</td>
+                        <td>7 лет</td>
+                        <td>Красно-черный пояс</td>
+                        <td>2 место на кубке России</td>
+                        <td><button class="delete-btn">Удалить</button></td>
+                    </tr>
+                    <tr>
+                        <td>Музыкальная школа</td>
+                        <td>5 лет</td>
+                        <td>Выпускник</td>
+                        <td>Диплом об окончании музыкальной школы</td>
+                        <td><button class="delete-btn">Удалить</button></td>
+                    </tr>
+                    <tr>
+                        <td>Dota 2</td>
+                        <td>4 года</td>
+                        <td>Эксперт</td>
+                        <td>Да</td>
+                        <td><button class="delete-btn">Удалить</button></td>
+                    </tr>
+                    <tr>
+                        <td>Тренажерный зал</td>
+                        <td>2 года</td>
+                        <td>Продвинутый</td>
+                        <td>Жим лежа 100кг</td>
+                        <td><button class="delete-btn">Удалить</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Секция 4: Управление таблицей (Задание 1 ЛР3) -->
+        <section id="table-manager" class="form-section">
+            <h2>Управление таблицей</h2>
+            <p>Добавьте новое хобби в таблицу:</p>
+            
+            <form id="hobby-form">
+                <div class="form-row">
+                    <div class="form-field">
+                        <label for="hobby-name">Хобби *</label>
+                        <input type="text" id="hobby-name" name="hobby-name" required>
+                        <div class="error-message" id="name-error">Поле "Хобби" обязательно для заполнения</div>
+                    </div>
+                    
+                    <div class="form-field">
+                        <label for="years">Сколько лет занимаюсь *</label>
+                        <input type="text" id="years" name="years" required>
+                        <div class="error-message" id="years-error">Поле "Сколько лет занимаюсь" обязательно для заполнения</div>
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-field">
+                        <label for="level">Уровень *</label>
+                        <input type="text" id="level" name="level" required>
+                        <div class="error-message" id="level-error">Поле "Уровень" обязательно для заполнения</div>
+                    </div>
+                    
+                    <div class="form-field">
+                        <label for="achievements">Достижения *</label>
+                        <input type="text" id="achievements" name="achievements" required>
+                        <div class="error-message" id="achievements-error">Поле "Достижения" обязательно для заполнения</div>
+                    </div>
+                </div>
+                
+                <div class="button-group">
+                    <button type="submit" id="add-btn">Добавить хобби</button>
+                    <button type="button" id="clear-table">Очистить таблицу</button>
+                </div>
+            </form>
+            
+            <div class="info-box">
+                <p><strong>Информация:</strong> Данные таблицы сохраняются автоматически в localStorage браузера. При перезагрузке страницы они будут восстановлены.</p>
+            </div>
+        </section>
+
+        <!-- Секция 5: Контакты -->
+        <section id="contacts">
+            <h2>Контакты</h2>
+            <p>Вы можете связаться со мной несколькими способами:</p>
+            
+            <!-- Ссылки разных типов -->
+            <div class="links">
+                <h3>Ссылки на внешние ресурсы:</h3>
+                <ul>
+                    <li><a href="https://www.omgtu.ru/" target="_blank">Официальный сайт университета</a> - внешний сайт</li>
+                    <li><a href="info@omgtu.ru">Написать мне на email</a> - ссылка на электронную почту</li>
+                    <li><a href="tel:+79835211816">Позвонить мне</a> - ссылка на телефон</li>
+                </ul>
+                
+                <h3>Социальные сети:</h3>
+                <ul>
+                    <li><a href="https://vk.com" target="_blank">ВКонтакте</a></li>
+                    <li><a href="https://web.telegram.org/a/" target="_blank">Telegram</a></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Секция 6: Слайдер (Задание 2 ЛР3) -->
+        <section id="slider" class="slider-section">
+            <h2>Слайдер с информацией</h2>
+            <p>Ниже представлен слайдер с интересной информацией о моих увлечениях и учебе:</p>
+            
+            <!-- НОВАЯ СТРУКТУРА СЛАЙДЕРА -->
+            <div class="slider-wrapper">
+                <div class="slider-container">
+                    <div class="slider" id="slider">
+                        <div class="slide">
+                            <h3>Спорт и тхэквондо</h3>
+                            <p>Занимаюсь тхэквондо уже 7 лет, достиг уровня красно-черного пояса. Участвовал в соревнованиях всероссийского уровня.</p>
+                        </div>
+                        <div class="slide">
+                            <h3>Музыкальное образование</h3>
+                            <p>Окончил музыкальную школу по классу фортепиано. Музыка помогает мне расслабиться после напряженного учебного дня.</p>
+                        </div>
+                        <div class="slide">
+                            <h3>Программирование</h3>
+                            <p>Изучаю веб-разработку, HTML, CSS и JavaScript. Этот сайт - моя первая полноценная работа в области фронтенд-разработки.</p>
+                        </div>
+                        <div class="slide">
+                            <h3>Учеба в ОмГТУ</h3>
+                            <p>Учусь на первом курсе факультета информационных технологий. Мечтаю стать профессиональным разработчиком.</p>
+                        </div>
+                    </div>
+                    
+                    <button class="slider-btn prev-btn" id="prev-btn">‹</button>
+                    <button class="slider-btn next-btn" id="next-btn">›</button>
+                </div>
+            </div>
+            
+            <div class="slider-controls">
+                <div class="slider-dots" id="slider-dots">
+                    <div class="dot active" data-slide="0"></div>
+                    <div class="dot" data-slide="1"></div>
+                    <div class="dot" data-slide="2"></div>
+                    <div class="dot" data-slide="3"></div>
+                </div>
+                
+                <button id="auto-toggle">Приостановить автопрокрутку</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 Студент первого курса ОмГТУ. Все права защищены.</p>
+            <p>Лабораторная работа №3 по фронтенд-разработке</p>
+        </div>
+    </footer>
+
+    <script>
+        // ========== ЗАДАНИЕ 1: Управление таблицей с сохранением в localStorage ==========
+        
+        // Инициализация данных таблицы
+        const STORAGE_KEY = 'hobbiesTableData';
+        
+        // Функция сохранения данных таблицы в localStorage
+        function saveTableData() {
+            const table = document.getElementById('hobbies-table');
+            const rows = table.querySelectorAll('tbody tr');
+            const data = [];
+            
+            rows.forEach(row => {
+                const cells = row.querySelectorAll('td');
+                if (cells.length >= 4) { // Проверяем, что строка содержит данные
+                    data.push({
+                        hobby: cells[0].textContent,
+                        years: cells[1].textContent,
+                        level: cells[2].textContent,
+                        achievements: cells[3].textContent
+                    });
+                }
+            });
+            
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+        }
+        
+        // Функция загрузки данных таблицы из localStorage
+        function loadTableData() {
+            const savedData = localStorage.getItem(STORAGE_KEY);
+            if (savedData) {
+                const data = JSON.parse(savedData);
+                const tbody = document.querySelector('#hobbies-table tbody');
+                
+                // Очищаем таблицу, кроме заголовка
+                tbody.innerHTML = '';
+                
+                // Добавляем сохраненные строки
+                data.forEach(item => {
+                    addTableRow(item.hobby, item.years, item.level, item.achievements);
+                });
+            }
+        }
+        
+        // Функция добавления строки в таблицу
+        function addTableRow(hobby, years, level, achievements) {
+            const table = document.getElementById('hobbies-table').getElementsByTagName('tbody')[0];
+            const newRow = table.insertRow();
+            
+            newRow.innerHTML = `
+                <td>${hobby}</td>
+                <td>${years}</td>
+                <td>${level}</td>
+                <td>${achievements}</td>
+                <td><button class="delete-btn">Удалить</button></td>
+            `;
+            
+            // Добавляем обработчик удаления для новой кнопки
+            newRow.querySelector('.delete-btn').addEventListener('click', function() {
+                newRow.remove();
+                saveTableData(); // Сохраняем изменения
+            });
+            
+            saveTableData(); // Сохраняем изменения
+        }
+        
+        // Функция валидации формы
+        function validateForm() {
+            let isValid = true;
+            
+            // Очищаем предыдущие ошибки
+            const errorMessages = document.querySelectorAll('.error-message');
+            const inputs = document.querySelectorAll('input');
+            
+            errorMessages.forEach(msg => {
+                msg.classList.remove('show');
+            });
+            
+            inputs.forEach(input => {
+                input.classList.remove('error');
+            });
+            
+            // Проверка на пустые поля
+            const hobbyName = document.getElementById('hobby-name');
+            const years = document.getElementById('years');
+            const level = document.getElementById('level');
+            const achievements = document.getElementById('achievements');
+            
+            const fields = [
+                { element: hobbyName, errorId: 'name-error' },
+                { element: years, errorId: 'years-error' },
+                { element: level, errorId: 'level-error' },
+                { element: achievements, errorId: 'achievements-error' }
+            ];
+            
+            fields.forEach(field => {
+                if (!field.element.value.trim()) {
+                    field.element.classList.add('error');
+                    document.getElementById(field.errorId).classList.add('show');
+                    isValid = false;
+                }
+            });
+            
+            return isValid;
+        }
+        
+        // Обработчик отправки формы
+        document.getElementById('hobby-form').addEventListener('submit', function(event) {
+            event.preventDefault();
+            
+            if (validateForm()) {
+                const hobbyName = document.getElementById('hobby-name').value;
+                const years = document.getElementById('years').value;
+                const level = document.getElementById('level').value;
+                const achievements = document.getElementById('achievements').value;
+                
+                addTableRow(hobbyName, years, level, achievements);
+                
+                // Очищаем форму
+                document.getElementById('hobby-form').reset();
+                
+                // Прокручиваем страницу к таблице
+                document.getElementById('hobbies').scrollIntoView({ behavior: 'smooth' });
+            }
+        });
+        
+        // Обработчик кнопки "Очистить таблицу"
+        document.getElementById('clear-table').addEventListener('click', function() {
+            if (confirm('Вы уверены, что хотите очистить всю таблицу? Все данные будут удалены.')) {
+                const tbody = document.querySelector('#hobbies-table tbody');
+                tbody.innerHTML = '';
+                localStorage.removeItem(STORAGE_KEY);
+            }
+        });
+        
+        // Добавляем обработчики удаления для существующих строк
+        document.addEventListener('DOMContentLoaded', function() {
+            const deleteButtons = document.querySelectorAll('.delete-btn');
+            deleteButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const row = this.closest('tr');
+                    row.remove();
+                    saveTableData(); // Сохраняем изменения
+                });
+            });
+            
+            // Загружаем сохраненные данные при загрузке страницы
+            loadTableData();
+        });
+        
+        // ========== ЗАДАНИЕ 2: Кастомный слайдер ==========
+
+document.addEventListener('DOMContentLoaded', function() {
+    const slider = document.getElementById('slider');
+    const slides = document.querySelectorAll('.slide');
+    const dots = document.querySelectorAll('.dot');
+    const prevBtn = document.getElementById('prev-btn');
+    const nextBtn = document.getElementById('next-btn');
+    const autoToggleBtn = document.getElementById('auto-toggle');
+    
+    let currentSlide = 0;
+    let autoSlideInterval;
+    let isAutoPlaying = true;
+    
+    // Функция для переключения слайдов
+    function goToSlide(slideIndex) {
+        // Зацикливание слайдера
+        if (slideIndex < 0) {
+            slideIndex = slides.length - 1;
+        } else if (slideIndex >= slides.length) {
+            slideIndex = 0;
+        }
+        
+        // Скрываем все слайды сначала
+        slides.forEach(slide => {
+            slide.style.opacity = '0';
+            slide.style.position = 'absolute';
+            slide.style.left = '100%';
+        });
+        
+        // Показываем текущий слайд
+        slides[slideIndex].style.opacity = '1';
+        slides[slideIndex].style.position = 'relative';
+        slides[slideIndex].style.left = '0';
+        slides[slideIndex].style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+        
+        // Анимация входа
+        setTimeout(() => {
+            slides[slideIndex].style.transform = 'translateX(0)';
+        }, 50);
+        
+        // Обновляем активную точку
+        dots.forEach(dot => dot.classList.remove('active'));
+        dots[slideIndex].classList.add('active');
+        
+        currentSlide = slideIndex;
+    }
+    
+    // Функция для следующего слайда
+    function nextSlide() {
+        // Анимация выхода текущего слайда
+        slides[currentSlide].style.transform = 'translateX(-100%)';
+        slides[currentSlide].style.opacity = '0';
+        
+        setTimeout(() => {
+            goToSlide(currentSlide + 1);
+        }, 500);
+    }
+    
+    // Функция для предыдущего слайда
+    function prevSlide() {
+        // Анимация выхода текущего слайда
+        slides[currentSlide].style.transform = 'translateX(100%)';
+        slides[currentSlide].style.opacity = '0';
+        
+        setTimeout(() => {
+            goToSlide(currentSlide - 1);
+        }, 500);
+    }
+    
+    // Функция для запуска автопрокрутки
+    function startAutoSlide() {
+        autoSlideInterval = setInterval(nextSlide, 5000); // 5 секунд
+        isAutoPlaying = true;
+        autoToggleBtn.textContent = 'Приостановить автопрокрутку';
+    }
+    
+    // Функция для остановки автопрокрутки
+    function stopAutoSlide() {
+        clearInterval(autoSlideInterval);
+        isAutoPlaying = false;
+        autoToggleBtn.textContent = 'Возобновить автопрокрутку';
+    }
+    
+    // Обработчики кнопок
+    prevBtn.addEventListener('click', () => {
+        prevSlide();
+        if (isAutoPlaying) {
+            stopAutoSlide();
+            startAutoSlide(); // Перезапускаем таймер
+        }
+    });
+    
+    nextBtn.addEventListener('click', () => {
+        nextSlide();
+        if (isAutoPlaying) {
+            stopAutoSlide();
+            startAutoSlide(); // Перезапускаем таймер
+        }
+    });
+    
+    // Обработчики точек навигации
+    dots.forEach(dot => {
+        dot.addEventListener('click', function() {
+            const slideIndex = parseInt(this.getAttribute('data-slide'));
+            
+            // Анимация смены слайда
+            slides[currentSlide].style.opacity = '0';
+            slides[currentSlide].style.transform = 'translateX(-100%)';
+            
+            setTimeout(() => {
+                goToSlide(slideIndex);
+            }, 300);
+            
+            if (isAutoPlaying) {
+                stopAutoSlide();
+                startAutoSlide(); // Перезапускаем таймер
+            }
+        });
+    });
+    
+    // Обработчик кнопки автопрокрутки
+    autoToggleBtn.addEventListener('click', function() {
+        if (isAutoPlaying) {
+            stopAutoSlide();
+        } else {
+            startAutoSlide();
+        }
+    });
+    
+    // Инициализация слайдера
+    function initSlider() {
+        // Скрываем все слайды кроме первого
+        slides.forEach((slide, index) => {
+            if (index !== 0) {
+                slide.style.opacity = '0';
+                slide.style.position = 'absolute';
+                slide.style.left = '100%';
+            } else {
+                slide.style.opacity = '1';
+                slide.style.position = 'relative';
+                slide.style.left = '0';
+            }
+            slide.style.transition = 'all 0.5s ease';
+        });
+    }
+    
+    // Инициализируем слайдер
+    initSlider();
+    
+    // Запускаем автопрокрутку при загрузке
+    startAutoSlide();
+    
+    // Останавливаем автопрокрутку при наведении на слайдер
+    const sliderContainer = document.querySelector('.slider-container');
+    sliderContainer.addEventListener('mouseenter', stopAutoSlide);
+    sliderContainer.addEventListener('mouseleave', function() {
+        if (isAutoPlaying) {
+            startAutoSlide();
+        }
+    });
+});
+    </script>
+</body>
+</html>
